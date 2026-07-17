@@ -1,0 +1,27 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100vh;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+    'Helvetica Neue', Arial, sans-serif;
+  /* Mango: sunny yellow through orange flesh to a red-pink blush */
+  background: linear-gradient(
+    135deg,
+    #ffe45c 0%,
+    #ffc93c 25%,
+    #ffa62b 50%,
+    #ff7b2e 75%,
+    #ef5b3f 100%
+  );
+  background-attachment: fixed;
+  color: #4a2c14;
+}
